@@ -1,2 +1,2 @@
-* [Github](imprint/github)
-* [Stack exchange (stackoverflow)](imprint/stackexchange)
+* [Github](github)
+* [Stack exchange (stackoverflow)](stackexchange)
